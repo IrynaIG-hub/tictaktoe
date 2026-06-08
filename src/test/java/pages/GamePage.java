@@ -611,7 +611,7 @@ public class GamePage extends BasePage {
     /**
      * Check if board contains symbol
      */
-    public static boolean isBoardContainsSymbol(GamePage game, String symbol, final int[] oIndexHolder) {
+    public boolean isBoardContainsSymbol(GamePage game, String symbol, final int[] oIndexHolder) {
         boolean result = false;
             String[] state = game.getBoardState();
             for (int i = 0; i < state.length; i++) {
