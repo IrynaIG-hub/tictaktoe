@@ -125,7 +125,7 @@ public class BaseChecksTests extends BaseTest {
 
 		// find a cell occupied by O (AI move). Wait up to ~5s for AI move to appear.
 		final int[] oIndexHolder = new int[]{-1};
-		GamePage.isBoardContainsSymbol(game, "o", oIndexHolder);
+		Assert.assertTrue(GamePage.isBoardContainsSymbol(game, "o", oIndexHolder), "Board does not contain required symbol");
 
 		int oIndex = oIndexHolder[0];
 		Assert.assertTrue(oIndex >= 0, "AI should place an O after player's move");

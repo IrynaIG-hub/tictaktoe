@@ -7,6 +7,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.testng.Assert;
 
 import java.util.List;
+import java.util.concurrent.atomic.AtomicBoolean;
 
 import static framework.base.Wait.waitForCondition;
 
@@ -611,18 +612,16 @@ public class GamePage extends BasePage {
      * Check if board contains symbol
      */
     public static boolean isBoardContainsSymbol(GamePage game, String symbol, final int[] oIndexHolder) {
-
-        waitForCondition(() -> {
+        boolean result = false;
             String[] state = game.getBoardState();
             for (int i = 0; i < state.length; i++) {
                 if (symbol.equalsIgnoreCase(state[i])) {
                     oIndexHolder[0] = i;
-                    return true;
+                    result = true;
+                    break;
                 }
             }
-            return false;
-        }, 5000);
-        return false;
+        return result;
     }
 
     /**
