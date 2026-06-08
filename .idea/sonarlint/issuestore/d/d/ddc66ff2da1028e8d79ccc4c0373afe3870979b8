@@ -1,0 +1,22 @@
+
+:
+java:S2629)"$Invoke method(s) only conditionally.(Ããêê
+?
+java:S2629x"$Invoke method(s) only conditionally.(©ÚÝ¹ûÿÿÿÿ
+;
+java:S2629¦"$Invoke method(s) only conditionally.(›Ì‘Ë
+=
+java:S1905$"'Remove this unnecessary cast to "long".(˜í¸¼
+t
+java:S2142-"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€
+Q
+java:S1612Œ":Replace this lambda with method reference 'File::getName'.(Íäå
+Z
+java:S1854ž">Remove this useless assignment to local variable "fluentWait".(ìÛ­ûÿÿÿÿ
+K
+java:S1481ž"/Remove this unused "fluentWait" local variable.(ìÛ­ûÿÿÿÿ
+>	java:S108§")Either remove or fill this block of code.(÷¨ç
+<
+java:S3457²"%String contains no format specifiers.(ê‹¬Ó
+G
+java:S1068",Remove this unused "instance" private field.(áÇáßþÿÿÿÿ
